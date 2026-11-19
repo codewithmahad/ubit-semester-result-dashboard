@@ -291,9 +291,9 @@ export const semester3: RawSemesterData = {
           grade: "C+",
         },
         "SE-451": {
-          marks: 53,
-          gradePoint: 1.4,
-          grade: "D+",
+          marks: 65,
+          gradePoint: 2.4,
+          grade: "C+",
         },
       },
     },
