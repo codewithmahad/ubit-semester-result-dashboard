@@ -61,6 +61,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 1.4,
           grade: "D+",
         },
+        "SE-455": {
+          marks: 32,
+          gradePoint: 0,
+          grade: "F",
+        },
       },
     },
     {
@@ -86,6 +91,11 @@ export const semester3: RawSemesterData = {
           marks: 66,
           gradePoint: 2.4,
           grade: "C+",
+        },
+        "SE-455": {
+          marks: 61,
+          gradePoint: 2,
+          grade: "C",
         },
       },
     },
@@ -113,6 +123,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 3.4,
           grade: "B+",
         },
+        "SE-455": {
+          marks: 64,
+          gradePoint: 2.4,
+          grade: "C+",
+        },
       },
     },
     {
@@ -139,6 +154,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 3,
           grade: "B",
         },
+        "SE-455": {
+          marks: 61,
+          gradePoint: 2,
+          grade: "C",
+        },
       },
     },
     {
@@ -164,6 +184,11 @@ export const semester3: RawSemesterData = {
           marks: 57,
           gradePoint: 1.8,
           grade: "C-",
+        },
+        "SE-455": {
+          marks: 62,
+          gradePoint: 2,
+          grade: "C",
         },
       },
     },
@@ -217,6 +242,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 2,
           grade: "C",
         },
+        "SE-455": {
+          marks: 71,
+          gradePoint: 3,
+          grade: "B",
+        },
       },
     },
     {
@@ -242,6 +272,11 @@ export const semester3: RawSemesterData = {
           marks: 61,
           gradePoint: 2,
           grade: "C",
+        },
+        "SE-455": {
+          marks: 64,
+          gradePoint: 2.4,
+          grade: "C+",
         },
       },
     },
@@ -269,6 +304,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 3,
           grade: "B",
         },
+        "SE-455": {
+          marks: 66,
+          gradePoint: 2.4,
+          grade: "C+",
+        },
       },
     },
     {
@@ -292,6 +332,11 @@ export const semester3: RawSemesterData = {
         },
         "SE-451": {
           marks: 65,
+          gradePoint: 2.4,
+          grade: "C+",
+        },
+        "SE-455": {
+          marks: 66,
           gradePoint: 2.4,
           grade: "C+",
         },
@@ -321,6 +366,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 3,
           grade: "B",
         },
+        "SE-455": {
+          marks: 61,
+          gradePoint: 2,
+          grade: "C",
+        },
       },
     },
     {
@@ -344,6 +394,11 @@ export const semester3: RawSemesterData = {
         },
         "SE-451": {
           marks: 60,
+          gradePoint: 1.8,
+          grade: "C-",
+        },
+        "SE-455": {
+          marks: 57,
           gradePoint: 1.8,
           grade: "C-",
         },
@@ -373,6 +428,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 3.4,
           grade: "B+",
         },
+        "SE-455": {
+          marks: 68,
+          gradePoint: 2.8,
+          grade: "B-",
+        },
       },
     },
     {
@@ -396,6 +456,11 @@ export const semester3: RawSemesterData = {
         },
         "SE-451": {
           marks: 69,
+          gradePoint: 2.8,
+          grade: "B-",
+        },
+        "SE-455": {
+          marks: 68,
           gradePoint: 2.8,
           grade: "B-",
         },
@@ -425,6 +490,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 2,
           grade: "C",
         },
+        "SE-455": {
+          marks: 67,
+          gradePoint: 2.4,
+          grade: "C+",
+        },
       },
     },
     {
@@ -450,6 +520,11 @@ export const semester3: RawSemesterData = {
           marks: 72,
           gradePoint: 3,
           grade: "B",
+        },
+        "SE-455": {
+          marks: 32,
+          gradePoint: 0,
+          grade: "F",
         },
       },
     },
@@ -477,6 +552,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 3.4,
           grade: "B+",
         },
+        "SE-455": {
+          marks: 74,
+          gradePoint: 3,
+          grade: "B",
+        },
       },
     },
     {
@@ -502,6 +582,11 @@ export const semester3: RawSemesterData = {
           marks: 76,
           gradePoint: 3.4,
           grade: "B+",
+        },
+        "SE-455": {
+          marks: 63,
+          gradePoint: 2,
+          grade: "C",
         },
       },
     },
@@ -529,6 +614,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 3,
           grade: "B",
         },
+        "SE-455": {
+          marks: 64,
+          gradePoint: 2.4,
+          grade: "C+",
+        },
       },
     },
     {
@@ -554,6 +644,11 @@ export const semester3: RawSemesterData = {
           marks: 71,
           gradePoint: 3,
           grade: "B",
+        },
+        "SE-455": {
+          marks: 62,
+          gradePoint: 2,
+          grade: "C",
         },
       },
     },
@@ -581,6 +676,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 3.4,
           grade: "B+",
         },
+        "SE-455": {
+          marks: 63,
+          gradePoint: 2,
+          grade: "C",
+        },
       },
     },
     {
@@ -607,6 +707,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 2.4,
           grade: "C+",
         },
+        "SE-455": {
+          marks: 61,
+          gradePoint: 2,
+          grade: "C",
+        },
       },
     },
     {
@@ -630,6 +735,11 @@ export const semester3: RawSemesterData = {
         },
         "SE-451": {
           marks: 67,
+          gradePoint: 2.4,
+          grade: "C+",
+        },
+        "SE-455": {
+          marks: 64,
           gradePoint: 2.4,
           grade: "C+",
         },
@@ -659,6 +769,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 3,
           grade: "B",
         },
+        "SE-455": {
+          marks: 62,
+          gradePoint: 2,
+          grade: "C",
+        },
       },
     },
     {
@@ -684,6 +799,11 @@ export const semester3: RawSemesterData = {
           marks: 71,
           gradePoint: 3,
           grade: "B",
+        },
+        "SE-455": {
+          marks: 61,
+          gradePoint: 2,
+          grade: "C",
         },
       },
     },
@@ -737,6 +857,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 3.4,
           grade: "B+",
         },
+        "SE-455": {
+          marks: 65,
+          gradePoint: 2.4,
+          grade: "C+",
+        },
       },
     },
     {
@@ -762,6 +887,11 @@ export const semester3: RawSemesterData = {
           marks: 63,
           gradePoint: 2,
           grade: "C",
+        },
+        "SE-455": {
+          marks: 85,
+          gradePoint: 4,
+          grade: "A",
         },
       },
     },
@@ -789,6 +919,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 3.4,
           grade: "B+",
         },
+        "SE-455": {
+          marks: 69,
+          gradePoint: 2.8,
+          grade: "B-",
+        },
       },
     },
     {
@@ -814,6 +949,11 @@ export const semester3: RawSemesterData = {
           marks: 73,
           gradePoint: 3,
           grade: "B",
+        },
+        "SE-455": {
+          marks: 65,
+          gradePoint: 2.4,
+          grade: "C+",
         },
       },
     },
@@ -841,6 +981,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 1.8,
           grade: "C-",
         },
+        "SE-455": {
+          marks: 75,
+          gradePoint: 3.4,
+          grade: "B+",
+        },
       },
     },
     {
@@ -866,6 +1011,11 @@ export const semester3: RawSemesterData = {
           marks: 41,
           gradePoint: 0,
           grade: "F",
+        },
+        "SE-455": {
+          marks: 62,
+          gradePoint: 2,
+          grade: "C",
         },
       },
     },
@@ -893,6 +1043,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 2.4,
           grade: "C+",
         },
+        "SE-455": {
+          marks: 71,
+          gradePoint: 3,
+          grade: "B",
+        },
       },
     },
     {
@@ -918,6 +1073,11 @@ export const semester3: RawSemesterData = {
           marks: 75,
           gradePoint: 3.4,
           grade: "B+",
+        },
+        "SE-455": {
+          marks: 64,
+          gradePoint: 2.4,
+          grade: "C+",
         },
       },
     },
@@ -945,6 +1105,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 2,
           grade: "C",
         },
+        "SE-455": {
+          marks: 60,
+          gradePoint: 1.8,
+          grade: "C-",
+        },
       },
     },
     {
@@ -970,6 +1135,11 @@ export const semester3: RawSemesterData = {
           marks: 26,
           gradePoint: 0,
           grade: "F",
+        },
+        "SE-455": {
+          marks: 52,
+          gradePoint: 1,
+          grade: "D",
         },
       },
     },
@@ -997,6 +1167,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 2.4,
           grade: "C+",
         },
+        "SE-455": {
+          marks: 50,
+          gradePoint: 1,
+          grade: "D",
+        },
       },
     },
     {
@@ -1022,6 +1197,11 @@ export const semester3: RawSemesterData = {
           marks: 64,
           gradePoint: 2.4,
           grade: "C+",
+        },
+        "SE-455": {
+          marks: 61,
+          gradePoint: 2,
+          grade: "C",
         },
       },
     },
@@ -1049,6 +1229,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 3,
           grade: "B",
         },
+        "SE-455": {
+          marks: 69,
+          gradePoint: 2.8,
+          grade: "B-",
+        },
       },
     },
     {
@@ -1074,6 +1259,11 @@ export const semester3: RawSemesterData = {
           marks: 61,
           gradePoint: 2,
           grade: "C",
+        },
+        "SE-455": {
+          marks: 64,
+          gradePoint: 2.4,
+          grade: "C+",
         },
       },
     },
@@ -1101,6 +1291,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 2,
           grade: "C",
         },
+        "SE-455": {
+          marks: 58,
+          gradePoint: 1.8,
+          grade: "C-",
+        },
       },
     },
     {
@@ -1126,6 +1321,11 @@ export const semester3: RawSemesterData = {
           marks: 52,
           gradePoint: 1,
           grade: "D",
+        },
+        "SE-455": {
+          marks: 60,
+          gradePoint: 1.8,
+          grade: "C-",
         },
       },
     },
@@ -1153,6 +1353,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 1.8,
           grade: "C-",
         },
+        "SE-455": {
+          marks: 56,
+          gradePoint: 1.4,
+          grade: "D+",
+        },
       },
     },
     {
@@ -1178,6 +1383,11 @@ export const semester3: RawSemesterData = {
           marks: 76,
           gradePoint: 3.4,
           grade: "B+",
+        },
+        "SE-455": {
+          marks: 62,
+          gradePoint: 2,
+          grade: "C",
         },
       },
     },
@@ -1205,6 +1415,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 3.8,
           grade: "A-",
         },
+        "SE-455": {
+          marks: 57,
+          gradePoint: 1.8,
+          grade: "C-",
+        },
       },
     },
     {
@@ -1227,6 +1442,11 @@ export const semester3: RawSemesterData = {
           grade: "B",
         },
         "SE-451": {
+          marks: 71,
+          gradePoint: 3,
+          grade: "B",
+        },
+        "SE-455": {
           marks: 71,
           gradePoint: 3,
           grade: "B",
@@ -1257,6 +1477,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 2.4,
           grade: "C+",
         },
+        "SE-455": {
+          marks: 64,
+          gradePoint: 2.4,
+          grade: "C+",
+        },
       },
     },
     {
@@ -1280,6 +1505,11 @@ export const semester3: RawSemesterData = {
         },
         "SE-451": {
           marks: 59,
+          gradePoint: 1.8,
+          grade: "C-",
+        },
+        "SE-455": {
+          marks: 60,
           gradePoint: 1.8,
           grade: "C-",
         },
@@ -1309,6 +1539,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 2.4,
           grade: "C+",
         },
+        "SE-455": {
+          marks: 70,
+          gradePoint: 2.8,
+          grade: "B-",
+        },
       },
     },
     {
@@ -1334,6 +1569,11 @@ export const semester3: RawSemesterData = {
           marks: 70,
           gradePoint: 2.8,
           grade: "B-",
+        },
+        "SE-455": {
+          marks: 63,
+          gradePoint: 2,
+          grade: "C",
         },
       },
     },
@@ -1361,6 +1601,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 4,
           grade: "A",
         },
+        "SE-455": {
+          marks: 69,
+          gradePoint: 2.8,
+          grade: "B-",
+        },
       },
     },
     {
@@ -1386,6 +1631,11 @@ export const semester3: RawSemesterData = {
           marks: 75,
           gradePoint: 3.4,
           grade: "B+",
+        },
+        "SE-455": {
+          marks: 72,
+          gradePoint: 3,
+          grade: "B",
         },
       },
     },
@@ -1439,6 +1689,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 2,
           grade: "C",
         },
+        "SE-455": {
+          marks: 59,
+          gradePoint: 1.8,
+          grade: "C-",
+        },
       },
     },
     {
@@ -1464,6 +1719,11 @@ export const semester3: RawSemesterData = {
           marks: 75,
           gradePoint: 3.4,
           grade: "B+",
+        },
+        "SE-455": {
+          marks: 50,
+          gradePoint: 1,
+          grade: "D",
         },
       },
     },
@@ -1491,6 +1751,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 3,
           grade: "B",
         },
+        "SE-455": {
+          marks: 60,
+          gradePoint: 1.8,
+          grade: "C-",
+        },
       },
     },
     {
@@ -1516,6 +1781,11 @@ export const semester3: RawSemesterData = {
           marks: 39,
           gradePoint: 0,
           grade: "F",
+        },
+        "SE-455": {
+          marks: 57,
+          gradePoint: 1.8,
+          grade: "C-",
         },
       },
     },
@@ -1543,6 +1813,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 2.4,
           grade: "C+",
         },
+        "SE-455": {
+          marks: 59,
+          gradePoint: 1.8,
+          grade: "C-",
+        },
       },
     },
     {
@@ -1568,6 +1843,11 @@ export const semester3: RawSemesterData = {
           marks: 72,
           gradePoint: 3,
           grade: "B",
+        },
+        "SE-455": {
+          marks: 67,
+          gradePoint: 2.4,
+          grade: "C+",
         },
       },
     },
@@ -1595,6 +1875,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 2.8,
           grade: "B-",
         },
+        "SE-455": {
+          marks: 71,
+          gradePoint: 3,
+          grade: "B",
+        },
       },
     },
     {
@@ -1620,6 +1905,11 @@ export const semester3: RawSemesterData = {
           marks: 73,
           gradePoint: 3,
           grade: "B",
+        },
+        "SE-455": {
+          marks: 67,
+          gradePoint: 2.4,
+          grade: "C+",
         },
       },
     },
@@ -1647,6 +1937,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 2,
           grade: "C",
         },
+        "SE-455": {
+          marks: 54,
+          gradePoint: 1.4,
+          grade: "D+",
+        },
       },
     },
     {
@@ -1672,6 +1967,11 @@ export const semester3: RawSemesterData = {
           marks: 71,
           gradePoint: 3,
           grade: "B",
+        },
+        "SE-455": {
+          marks: 66,
+          gradePoint: 2.4,
+          grade: "C+",
         },
       },
     },
@@ -1699,6 +1999,11 @@ export const semester3: RawSemesterData = {
           gradePoint: 4,
           grade: "A",
         },
+        "SE-455": {
+          marks: 61,
+          gradePoint: 2,
+          grade: "C",
+        },
       },
     },
     {
@@ -1724,6 +2029,11 @@ export const semester3: RawSemesterData = {
           marks: 74,
           gradePoint: 3,
           grade: "B",
+        },
+        "SE-455": {
+          marks: 54,
+          gradePoint: 1.4,
+          grade: "D+",
         },
       },
     },
