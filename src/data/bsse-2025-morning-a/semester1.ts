@@ -737,7 +737,7 @@ export const semester1: RawSemesterData = {
             roll: "B24110106061",
             name: "RABIA FATIMA",
             results: {
-                "SE-351": { marks: 60.5, grade: "C", gradePoint: 2 },
+                "SE-351": { marks: 70.5, grade: "B", gradePoint: 3 },
                 "SE-353": { marks: 86, grade: "A", gradePoint: 4.0 },
                 "SE-355": { marks: 90, grade: "A+", gradePoint: 4.0 },
                 "SE-357": { marks: 68, grade: "B-", gradePoint: 2.8 },
