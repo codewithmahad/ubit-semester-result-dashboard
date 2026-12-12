@@ -39,7 +39,7 @@ export function CGPATable({ semesters, tabsList }: CGPATableProps) {
         const baseCols: ColumnDef<CGPARanking>[] = [
             {
                 accessorKey: "rank",
-                header: () => <Th>Final Rank</Th>,
+                header: () => <Th>Rank</Th>,
                 cell: ({ row }) => <MedalBadge medalRank={row.getValue("rank") as number} displayNumber={row.getValue("rank") as number} />,
             },
             {
@@ -62,26 +62,34 @@ export function CGPATable({ semesters, tabsList }: CGPATableProps) {
             },
         ];
 
-        const semCols: ColumnDef<CGPARanking>[] = semesters.map((sem, idx) => ({
-            id: `sem${idx}`,
-            header: () => <Th>{sem.name.split(' ').slice(1).join(' ')} SGPA</Th>,
-            cell: ({ row }) => {
-                const stat = row.original.semesterStats?.find(s => s.name === sem.name);
-                const v = stat ? stat.sgpa : 0;
-                return (
-                    <div className="flex justify-center items-center w-full">
-                        {v === 0
-                            ? <span className="text-ubit-faint">–</span>
-                            : <span className="font-bold text-[11px] sm:text-[13px] tabular-nums text-ubit-ink">{v.toFixed(2)}</span>}
-                    </div>
-                )
-            },
-        }));
+        const semCols: ColumnDef<CGPARanking>[] = semesters.map((sem, idx) => {
+            const semMatch = sem.name.match(/\bSemester\s+([IVXLCDM]+|\d+)/i);
+            const shortSemLabel = semMatch ? `Sem ${semMatch[1]}` : `Sem ${idx + 1}`;
+            return {
+                id: `sem${idx}`,
+                header: () => (
+                    <span title={`${sem.name} SGPA`}>
+                        <Th>{shortSemLabel}</Th>
+                    </span>
+                ),
+                cell: ({ row }) => {
+                    const stat = row.original.semesterStats?.find(s => s.name === sem.name);
+                    const v = stat ? stat.sgpa : 0;
+                    return (
+                        <div className="flex justify-center items-center w-full">
+                            {v === 0
+                                ? <span className="text-ubit-faint">–</span>
+                                : <span className="font-bold text-[11px] sm:text-[13px] tabular-nums text-ubit-ink">{v.toFixed(2)}</span>}
+                        </div>
+                    )
+                },
+            };
+        });
 
         const endCols: ColumnDef<CGPARanking>[] = [
             {
                 accessorKey: "totalMarks",
-                header: () => <Th>Grand Total</Th>,
+                header: () => <Th>Total</Th>,
                 cell: ({ row }) => (
                     <div className="flex justify-center items-center w-full">
                         <span className="font-bold text-[12px] sm:text-[14px] tabular-nums text-ubit-ink">
@@ -92,7 +100,7 @@ export function CGPATable({ semesters, tabsList }: CGPATableProps) {
             },
             {
                 accessorKey: "cgpa",
-                header: () => <Th>Cumulative GPA</Th>,
+                header: () => <Th>CGPA</Th>,
                 cell: ({ row }) => {
                     const cgpa = row.getValue("cgpa") as number
                     const rank = row.original.rank || 0

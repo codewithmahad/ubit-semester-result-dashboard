@@ -35,7 +35,7 @@ export const CLASS_REGISTRY: ClassMetadata[] = [
     section: "Section A",
     degree: "Software Engineering",
     cr: "Muhammad Tamjeed Hussain",
-    activeSemesters: ["semester1", "semester2", "semester3"],
+    activeSemesters: ["semester1", "semester2", "semester3", "semester4"],
   },
   {
     id: "bscs-2025-morning-b",

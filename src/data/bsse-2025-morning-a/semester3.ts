@@ -6,6 +6,7 @@ export const semester3: RawSemesterData = {
     university: "UBIT - University of Karachi",
     courses: [
         { code: "SE-451", name: "Data Structures and Applications", creditHours: 4 },
+        { code: "SE-453", name: "Software Requirement Engineering", creditHours: 3 },
         { code: "SE-455", name: "Digital Logic Design", creditHours: 3 },
         { code: "SE-457", name: "Linear Algebra", creditHours: 3 },
         { code: "SE-461", name: "Urdu", creditHours: 2 }
@@ -16,6 +17,7 @@ export const semester3: RawSemesterData = {
             name: "ABDUL REHMAN AHMED",
             results: {
                 "SE-451": { marks: 65, grade: "C+", gradePoint: 2.4 },
+                "SE-453": { marks: 63, grade: "C", gradePoint: 2.0 },
                 "SE-455": { marks: 40, grade: "F", gradePoint: 0.0 },
                 "SE-457": { marks: 32, grade: "F", gradePoint: 0.0 },
                 "SE-461": { marks: 70, grade: "B-", gradePoint: 2.8 }
@@ -35,6 +37,7 @@ export const semester3: RawSemesterData = {
             name: "ABDULLAH",
             results: {
                 "SE-451": { marks: 88, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 71, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 68, grade: "B-", gradePoint: 2.8 },
                 "SE-457": { marks: 86, grade: "A", gradePoint: 4.0 },
                 "SE-461": { marks: 75, grade: "B+", gradePoint: 3.4 }
@@ -45,6 +48,7 @@ export const semester3: RawSemesterData = {
             name: "ABEERA FAIZ",
             results: {
                 "SE-451": { marks: 81, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 72, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 71, grade: "B", gradePoint: 3.0 },
                 "SE-457": { marks: 94, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -55,6 +59,7 @@ export const semester3: RawSemesterData = {
             name: "AFIFA",
             results: {
                 "SE-451": { marks: 81, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 81, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 76, grade: "B+", gradePoint: 3.4 },
                 "SE-457": { marks: 95, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 87, grade: "A", gradePoint: 4.0 }
@@ -65,6 +70,7 @@ export const semester3: RawSemesterData = {
             name: "AHMED MOHIUDDIN",
             results: {
                 "SE-451": { marks: 71, grade: "B", gradePoint: 3.0 },
+                "SE-453": { marks: 69, grade: "B-", gradePoint: 2.8 },
                 "SE-455": { marks: 58, grade: "C-", gradePoint: 1.8 },
                 "SE-457": { marks: 61, grade: "C", gradePoint: 2.0 },
                 "SE-461": { marks: 70, grade: "B-", gradePoint: 2.8 }
@@ -75,6 +81,7 @@ export const semester3: RawSemesterData = {
             name: "AHSAN ZAHEER SHAIKH",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 81, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 71, grade: "B", gradePoint: 3.0 },
                 "SE-457": { marks: 98, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 87, grade: "A", gradePoint: 4.0 }
@@ -85,6 +92,7 @@ export const semester3: RawSemesterData = {
             name: "ALI YAQOOB KHAN",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 77, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 73, grade: "B", gradePoint: 3.0 },
                 "SE-457": { marks: 94, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 87, grade: "A", gradePoint: 4.0 }
@@ -95,6 +103,7 @@ export const semester3: RawSemesterData = {
             name: "AMMAR AHMED",
             results: {
                 "SE-451": { marks: 75, grade: "B+", gradePoint: 3.4 },
+                "SE-453": { marks: 72, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 53, grade: "D+", gradePoint: 1.4 },
                 "SE-457": { marks: 54, grade: "D+", gradePoint: 1.4 },
                 "SE-461": { marks: 82, grade: "A-", gradePoint: 3.8 }
@@ -105,6 +114,7 @@ export const semester3: RawSemesterData = {
             name: "ANOUSHA FARHAN",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 82, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 66, grade: "C+", gradePoint: 2.4 },
                 "SE-457": { marks: 93, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 87, grade: "A", gradePoint: 4.0 }
@@ -115,6 +125,7 @@ export const semester3: RawSemesterData = {
             name: "ANUMTA NADEEM",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 78, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 72, grade: "B", gradePoint: 3.0 },
                 "SE-457": { marks: 64, grade: "C+", gradePoint: 2.4 },
                 "SE-461": { marks: 83, grade: "A-", gradePoint: 3.8 }
@@ -125,6 +136,7 @@ export const semester3: RawSemesterData = {
             name: "ANUMTA TARIQ",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 77, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 75, grade: "B+", gradePoint: 3.4 },
                 "SE-457": { marks: 78, grade: "B+", gradePoint: 3.4 },
                 "SE-461": { marks: 76, grade: "B+", gradePoint: 3.4 }
@@ -135,6 +147,7 @@ export const semester3: RawSemesterData = {
             name: "AZAAN MEHTAB KHAN",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 75, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 65, grade: "C+", gradePoint: 2.4 },
                 "SE-457": { marks: 88, grade: "A", gradePoint: 4.0 },
                 "SE-461": { marks: 85, grade: "A", gradePoint: 4.0 }
@@ -145,6 +158,7 @@ export const semester3: RawSemesterData = {
             name: "AZWA AHMED",
             results: {
                 "SE-451": { marks: 76, grade: "B+", gradePoint: 3.4 },
+                "SE-453": { marks: 74, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 77, grade: "B+", gradePoint: 3.4 },
                 "SE-457": { marks: 92, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 84, grade: "A-", gradePoint: 3.8 }
@@ -155,6 +169,7 @@ export const semester3: RawSemesterData = {
             name: "DUA E ZEHRA",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 72, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 74, grade: "B", gradePoint: 3.0 },
                 "SE-457": { marks: 71, grade: "B", gradePoint: 3.0 },
                 "SE-461": { marks: 83, grade: "A-", gradePoint: 3.8 }
@@ -165,6 +180,7 @@ export const semester3: RawSemesterData = {
             name: "DUA ENAM",
             results: {
                 "SE-451": { marks: 81, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 82, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 76, grade: "B+", gradePoint: 3.4 },
                 "SE-457": { marks: 86, grade: "A", gradePoint: 4.0 },
                 "SE-461": { marks: 87, grade: "A", gradePoint: 4.0 }
@@ -175,6 +191,7 @@ export const semester3: RawSemesterData = {
             name: "EMAN IQBAL",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 81, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 55, grade: "D+", gradePoint: 1.4 },
                 "SE-457": { marks: 87, grade: "A", gradePoint: 4.0 },
                 "SE-461": { marks: 86, grade: "A", gradePoint: 4.0 }
@@ -185,6 +202,7 @@ export const semester3: RawSemesterData = {
             name: "EZHA FATIMA",
             results: {
                 "SE-451": { marks: 72, grade: "B", gradePoint: 3.0 },
+                "SE-453": { marks: 76, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 71, grade: "B", gradePoint: 3.0 },
                 "SE-457": { marks: 65, grade: "C+", gradePoint: 2.4 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -195,6 +213,7 @@ export const semester3: RawSemesterData = {
             name: "FABHA IQBAL",
             results: {
                 "SE-451": { marks: 81, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 82, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 68, grade: "B-", gradePoint: 2.8 },
                 "SE-457": { marks: 91, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 86, grade: "A", gradePoint: 4.0 }
@@ -205,6 +224,7 @@ export const semester3: RawSemesterData = {
             name: "FATIMA RAZA KHAN",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 75, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 70, grade: "B-", gradePoint: 2.8 },
                 "SE-457": { marks: 76, grade: "B+", gradePoint: 3.4 },
                 "SE-461": { marks: 78, grade: "B+", gradePoint: 3.4 }
@@ -215,6 +235,7 @@ export const semester3: RawSemesterData = {
             name: "HAFIZ HUZAIFA BIN WAQAS",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 77, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 77, grade: "B+", gradePoint: 3.4 },
                 "SE-457": { marks: 98, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -225,6 +246,7 @@ export const semester3: RawSemesterData = {
             name: "HAFIZA WADIAH IQBAL",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 73, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 72, grade: "B", gradePoint: 3.0 },
                 "SE-457": { marks: 81, grade: "A-", gradePoint: 3.8 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -243,6 +265,7 @@ export const semester3: RawSemesterData = {
             name: "HAMMAD TAHIR",
             results: {
                 "SE-451": { marks: 76, grade: "B+", gradePoint: 3.4 },
+                "SE-453": { marks: 73, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 57, grade: "C-", gradePoint: 1.8 },
                 "SE-457": { marks: 71, grade: "B", gradePoint: 3.0 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -261,6 +284,7 @@ export const semester3: RawSemesterData = {
             name: "IJAZ",
             results: {
                 "SE-451": { marks: 75, grade: "B+", gradePoint: 3.4 },
+                "SE-453": { marks: 73, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 58, grade: "C-", gradePoint: 1.8 },
                 "SE-457": { marks: 42, grade: "F", gradePoint: 0.0 },
                 "SE-461": { marks: 78, grade: "B+", gradePoint: 3.4 }
@@ -271,6 +295,7 @@ export const semester3: RawSemesterData = {
             name: "KAAIF AHMED KHAN",
             results: {
                 "SE-451": { marks: 86, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 76, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 75, grade: "B+", gradePoint: 3.4 },
                 "SE-457": { marks: 82, grade: "A-", gradePoint: 3.8 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -281,6 +306,7 @@ export const semester3: RawSemesterData = {
             name: "LAIBA SIDDIQUI",
             results: {
                 "SE-451": { marks: 72, grade: "B", gradePoint: 3.0 },
+                "SE-453": { marks: 68, grade: "B-", gradePoint: 2.8 },
                 "SE-455": { marks: 41, grade: "F", gradePoint: 0.0 },
                 "SE-457": { marks: 27, grade: "F", gradePoint: 0.0 },
                 "SE-461": { marks: 73, grade: "B", gradePoint: 3.0 }
@@ -291,6 +317,7 @@ export const semester3: RawSemesterData = {
             name: "MANAHIL NOOR",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 85, grade: "A", gradePoint: 4.0 },
                 "SE-455": { marks: 65, grade: "C+", gradePoint: 2.4 },
                 "SE-457": { marks: 92, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -301,6 +328,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD ARHAM REHAN",
             results: {
                 "SE-451": { marks: 68, grade: "B-", gradePoint: 2.8 },
+                "SE-453": { marks: 66, grade: "C+", gradePoint: 2.4 },
                 "SE-455": { marks: 72, grade: "B", gradePoint: 3.0 },
                 "SE-457": { marks: 59, grade: "C-", gradePoint: 1.8 },
                 "SE-461": { marks: 77, grade: "B+", gradePoint: 3.4 }
@@ -311,6 +339,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD ASIM KHAN",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 71, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 53, grade: "D+", gradePoint: 1.4 },
                 "SE-457": { marks: 66, grade: "C+", gradePoint: 2.4 },
                 "SE-461": { marks: 75, grade: "B+", gradePoint: 3.4 }
@@ -321,6 +350,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD EHTAISHAM ALI",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 84, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 72, grade: "B", gradePoint: 3.0 },
                 "SE-457": { marks: 89, grade: "A", gradePoint: 4.0 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -331,6 +361,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD FASEEH",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 72, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 70, grade: "B-", gradePoint: 2.8 },
                 "SE-457": { marks: 83, grade: "A-", gradePoint: 3.8 },
                 "SE-461": { marks: 86, grade: "A", gradePoint: 4.0 }
@@ -341,6 +372,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD HADI ANSARI",
             results: {
                 "SE-451": { marks: 81, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 78, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 66, grade: "C+", gradePoint: 2.4 },
                 "SE-457": { marks: 65, grade: "C+", gradePoint: 2.4 },
                 "SE-461": { marks: 78, grade: "B+", gradePoint: 3.4 }
@@ -351,6 +383,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD HAMZA",
             results: {
                 "SE-451": { marks: 72, grade: "B", gradePoint: 3.0 },
+                "SE-453": { marks: 68, grade: "B-", gradePoint: 2.8 },
                 "SE-455": { marks: 41, grade: "F", gradePoint: 0.0 },
                 "SE-457": { marks: 10, grade: "F", gradePoint: 0.0 },
                 "SE-461": { marks: 73, grade: "B", gradePoint: 3.0 }
@@ -361,6 +394,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD HAMZA SIDDIQUI",
             results: {
                 "SE-451": { marks: 76, grade: "B+", gradePoint: 3.4 },
+                "SE-453": { marks: 75, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 64, grade: "C+", gradePoint: 2.4 },
                 "SE-457": { marks: 34, grade: "F", gradePoint: 0.0 },
                 "SE-461": { marks: 68, grade: "B-", gradePoint: 2.8 }
@@ -371,6 +405,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD HARIS JAWAID",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 53, grade: "D+", gradePoint: 1.4 },
                 "SE-455": { marks: 59, grade: "C-", gradePoint: 1.8 },
                 "SE-457": { marks: 57, grade: "C-", gradePoint: 1.8 },
                 "SE-461": { marks: 74, grade: "B", gradePoint: 3.0 }
@@ -381,6 +416,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD HUNAIN AHMED",
             results: {
                 "SE-451": { marks: 75, grade: "B+", gradePoint: 3.4 },
+                "SE-453": { marks: 77, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 53, grade: "D+", gradePoint: 1.4 },
                 "SE-457": { marks: 35, grade: "F", gradePoint: 0.0 },
                 "SE-461": { marks: 72, grade: "B", gradePoint: 3.0 }
@@ -391,6 +427,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD IRTIZA KHAN",
             results: {
                 "SE-451": { marks: 72, grade: "B", gradePoint: 3.0 },
+                "SE-453": { marks: 81, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 64, grade: "C+", gradePoint: 2.4 },
                 "SE-457": { marks: 43, grade: "F", gradePoint: 0.0 },
                 "SE-461": { marks: 78, grade: "B+", gradePoint: 3.4 }
@@ -401,6 +438,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD ISBAH ARFIN",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 74, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 66, grade: "C+", gradePoint: 2.4 },
                 "SE-457": { marks: 65, grade: "C+", gradePoint: 2.4 },
                 "SE-461": { marks: 76, grade: "B+", gradePoint: 3.4 }
@@ -411,6 +449,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD JAVED",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 72, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 72, grade: "B", gradePoint: 3.0 },
                 "SE-457": { marks: 76, grade: "B+", gradePoint: 3.4 },
                 "SE-461": { marks: 82, grade: "A-", gradePoint: 3.8 }
@@ -430,6 +469,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD MUBASHIRUDDIN",
             results: {
                 "SE-451": { marks: 75, grade: "B+", gradePoint: 3.4 },
+                "SE-453": { marks: 75, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 64, grade: "C+", gradePoint: 2.4 },
                 "SE-457": { marks: 61, grade: "C", gradePoint: 2.0 },
                 "SE-461": { marks: 83, grade: "A-", gradePoint: 3.8 }
@@ -440,6 +480,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD RAYYAN KHAN",
             results: {
                 "SE-451": { marks: 76, grade: "B+", gradePoint: 3.4 },
+                "SE-453": { marks: 75, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 58, grade: "C-", gradePoint: 1.8 },
                 "SE-457": { marks: 52, grade: "D", gradePoint: 1.0 },
                 "SE-461": { marks: 80, grade: "A-", gradePoint: 3.8 }
@@ -450,6 +491,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD SAAD PERVAIZ",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 59, grade: "C-", gradePoint: 1.8 },
                 "SE-455": { marks: 67, grade: "C+", gradePoint: 2.4 },
                 "SE-457": { marks: 78, grade: "B+", gradePoint: 3.4 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -460,6 +502,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD SARIM",
             results: {
                 "SE-451": { marks: 76, grade: "B+", gradePoint: 3.4 },
+                "SE-453": { marks: 75, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 63, grade: "C", gradePoint: 2.0 },
                 "SE-457": { marks: 66, grade: "C+", gradePoint: 2.4 },
                 "SE-461": { marks: 85, grade: "A", gradePoint: 4.0 }
@@ -470,6 +513,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD SHARJEEL",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 71, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 67, grade: "C+", gradePoint: 2.4 },
                 "SE-457": { marks: 78, grade: "B+", gradePoint: 3.4 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -480,6 +524,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD TAHA",
             results: {
                 "SE-451": { marks: 76, grade: "B+", gradePoint: 3.4 },
+                "SE-453": { marks: 82, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 75, grade: "B+", gradePoint: 3.4 },
                 "SE-457": { marks: 62, grade: "C", gradePoint: 2.0 },
                 "SE-461": { marks: 82, grade: "A-", gradePoint: 3.8 }
@@ -490,6 +535,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD TALHA",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 73, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 68, grade: "B-", gradePoint: 2.8 },
                 "SE-457": { marks: 75, grade: "B+", gradePoint: 3.4 },
                 "SE-461": { marks: 87, grade: "A", gradePoint: 4.0 }
@@ -500,6 +546,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD TALHA SHAFIQUE",
             results: {
                 "SE-451": { marks: 81, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 73, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 59, grade: "C-", gradePoint: 1.8 },
                 "SE-457": { marks: 39, grade: "F", gradePoint: 0.0 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -510,6 +557,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD TAMJEED HUSSAIN",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 80, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 58, grade: "C-", gradePoint: 1.8 },
                 "SE-457": { marks: 52, grade: "D", gradePoint: 1.0 },
                 "SE-461": { marks: 75, grade: "B+", gradePoint: 3.4 }
@@ -520,6 +568,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD UMER KHAN",
             results: {
                 "SE-451": { marks: 72, grade: "B", gradePoint: 3.0 },
+                "SE-453": { marks: 68, grade: "B-", gradePoint: 2.8 },
                 "SE-455": { marks: 57, grade: "C-", gradePoint: 1.8 },
                 "SE-457": { marks: 11, grade: "F", gradePoint: 0.0 },
                 "SE-461": { marks: 55, grade: "D+", gradePoint: 1.4 }
@@ -530,6 +579,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD USMAN ASIF",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 83, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 72, grade: "B", gradePoint: 3.0 },
                 "SE-457": { marks: 61, grade: "C", gradePoint: 2.0 },
                 "SE-461": { marks: 82, grade: "A-", gradePoint: 3.8 }
@@ -540,6 +590,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD ZAID",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 70, grade: "B-", gradePoint: 2.8 },
                 "SE-455": { marks: 63, grade: "C", gradePoint: 2.0 },
                 "SE-457": { marks: 83, grade: "A-", gradePoint: 3.8 },
                 "SE-461": { marks: 85, grade: "A", gradePoint: 4.0 }
@@ -550,6 +601,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD ZAID BIN SHAHID",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 72, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 68, grade: "B-", gradePoint: 2.8 },
                 "SE-457": { marks: 66, grade: "C+", gradePoint: 2.4 },
                 "SE-461": { marks: 81, grade: "A-", gradePoint: 3.8 }
@@ -560,6 +612,7 @@ export const semester3: RawSemesterData = {
             name: "MUHAMMAD ZARRAR HADEER",
             results: {
                 "SE-451": { marks: 81, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 81, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 62, grade: "C", gradePoint: 2.0 },
                 "SE-457": { marks: 82, grade: "A-", gradePoint: 3.8 },
                 "SE-461": { marks: 83, grade: "A-", gradePoint: 3.8 }
@@ -570,6 +623,7 @@ export const semester3: RawSemesterData = {
             name: "MUJTABA ASIM",
             results: {
                 "SE-451": { marks: 71, grade: "B", gradePoint: 3.0 },
+                "SE-453": { marks: 58, grade: "C-", gradePoint: 1.8 },
                 "SE-455": { marks: 60, grade: "C-", gradePoint: 1.8 },
                 "SE-457": { marks: 10, grade: "F", gradePoint: 0.0 },
                 "SE-461": { marks: 71, grade: "B", gradePoint: 3.0 }
@@ -580,6 +634,7 @@ export const semester3: RawSemesterData = {
             name: "MUSTAFA MURTAZA",
             results: {
                 "SE-451": { marks: 76, grade: "B+", gradePoint: 3.4 },
+                "SE-453": { marks: 69, grade: "B-", gradePoint: 2.8 },
                 "SE-455": { marks: 33, grade: "F", gradePoint: 0.0 },
                 "SE-457": { marks: 36, grade: "F", gradePoint: 0.0 },
                 "SE-461": { marks: 50, grade: "D", gradePoint: 1.0 }
@@ -590,6 +645,7 @@ export const semester3: RawSemesterData = {
             name: "MUZNA",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 75, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 69, grade: "B-", gradePoint: 2.8 },
                 "SE-457": { marks: 94, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 86, grade: "A", gradePoint: 4.0 }
@@ -600,6 +656,7 @@ export const semester3: RawSemesterData = {
             name: "QURRATULAIN",
             results: {
                 "SE-451": { marks: 81, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 83, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 66, grade: "C+", gradePoint: 2.4 },
                 "SE-457": { marks: 71, grade: "B", gradePoint: 3.0 },
                 "SE-461": { marks: 87, grade: "A", gradePoint: 4.0 }
@@ -610,6 +667,7 @@ export const semester3: RawSemesterData = {
             name: "RABIA FATIMA",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 83, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 70, grade: "B-", gradePoint: 2.8 },
                 "SE-457": { marks: 63, grade: "C", gradePoint: 2.0 },
                 "SE-461": { marks: 87, grade: "A", gradePoint: 4.0 }
@@ -620,6 +678,7 @@ export const semester3: RawSemesterData = {
             name: "RABIYA",
             results: {
                 "SE-451": { marks: 81, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 83, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 68, grade: "B-", gradePoint: 2.8 },
                 "SE-457": { marks: 79, grade: "B+", gradePoint: 3.4 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -630,6 +689,7 @@ export const semester3: RawSemesterData = {
             name: "RIJA E ZEHRA",
             results: {
                 "SE-451": { marks: 76, grade: "B+", gradePoint: 3.4 },
+                "SE-453": { marks: 77, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 39, grade: "F", gradePoint: 0.0 },
                 "SE-457": { marks: 78, grade: "B+", gradePoint: 3.4 },
                 "SE-461": { marks: 86, grade: "A", gradePoint: 4.0 }
@@ -640,6 +700,7 @@ export const semester3: RawSemesterData = {
             name: "SADIA AHMED",
             results: {
                 "SE-451": { marks: 81, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 77, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 70, grade: "B-", gradePoint: 2.8 },
                 "SE-457": { marks: 83, grade: "A-", gradePoint: 3.8 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -650,6 +711,7 @@ export const semester3: RawSemesterData = {
             name: "SAIF UL LLAH",
             results: {
                 "SE-451": { marks: 71, grade: "B", gradePoint: 3.0 },
+                "SE-453": { marks: 71, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 61, grade: "C", gradePoint: 2.0 },
                 "SE-457": { marks: 24, grade: "F", gradePoint: 0.0 },
                 "SE-461": { marks: 85, grade: "A", gradePoint: 4.0 }
@@ -660,6 +722,7 @@ export const semester3: RawSemesterData = {
             name: "SAMEER AZAM KHAN",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 77, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 64, grade: "C+", gradePoint: 2.4 },
                 "SE-457": { marks: 72, grade: "B", gradePoint: 3.0 },
                 "SE-461": { marks: 84, grade: "A-", gradePoint: 3.8 }
@@ -678,6 +741,7 @@ export const semester3: RawSemesterData = {
             name: "SAMIA QADRI",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 83, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 80, grade: "A-", gradePoint: 3.8 },
                 "SE-457": { marks: 94, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 86, grade: "A", gradePoint: 4.0 }
@@ -688,6 +752,7 @@ export const semester3: RawSemesterData = {
             name: "SHAHMEER SIDDIQUI",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 78, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 77, grade: "B+", gradePoint: 3.4 },
                 "SE-457": { marks: 91, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -698,6 +763,7 @@ export const semester3: RawSemesterData = {
             name: "SHARJEEL AHMED",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 75, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 78, grade: "B+", gradePoint: 3.4 },
                 "SE-457": { marks: 94, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 76, grade: "B+", gradePoint: 3.4 }
@@ -717,6 +783,7 @@ export const semester3: RawSemesterData = {
             name: "SYED HAMZA",
             results: {
                 "SE-451": { marks: 81, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 76, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 70, grade: "B-", gradePoint: 2.8 },
                 "SE-457": { marks: 54, grade: "D+", gradePoint: 1.4 },
                 "SE-461": { marks: 76, grade: "B+", gradePoint: 3.4 }
@@ -727,6 +794,7 @@ export const semester3: RawSemesterData = {
             name: "SYED MOHIB",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 72, grade: "B", gradePoint: 3.0 },
                 "SE-455": { marks: 68, grade: "B-", gradePoint: 2.8 },
                 "SE-457": { marks: 97, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -737,6 +805,7 @@ export const semester3: RawSemesterData = {
             name: "SYED MOHTASHIM ALI",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 76, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 71, grade: "B", gradePoint: 3.0 },
                 "SE-457": { marks: 83, grade: "A-", gradePoint: 3.8 },
                 "SE-461": { marks: 87, grade: "A", gradePoint: 4.0 }
@@ -747,6 +816,7 @@ export const semester3: RawSemesterData = {
             name: "SYED MUHAMMAD AREEB IQBAL",
             results: {
                 "SE-451": { marks: 71, grade: "B", gradePoint: 3.0 },
+                "SE-453": { marks: 70, grade: "B-", gradePoint: 2.8 },
                 "SE-455": { marks: 36, grade: "F", gradePoint: 0.0 },
                 "SE-457": { marks: 11, grade: "F", gradePoint: 0.0 },
                 "SE-461": { marks: 70, grade: "B-", gradePoint: 2.8 }
@@ -757,6 +827,7 @@ export const semester3: RawSemesterData = {
             name: "SYED SAAD BIN IRFAN",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 83, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 67, grade: "C+", gradePoint: 2.4 },
                 "SE-457": { marks: 87, grade: "A", gradePoint: 4.0 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -767,6 +838,7 @@ export const semester3: RawSemesterData = {
             name: "SYEDA SARA AMIR",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 85, grade: "A", gradePoint: 4.0 },
                 "SE-455": { marks: 61, grade: "C", gradePoint: 2.0 },
                 "SE-457": { marks: 75, grade: "B+", gradePoint: 3.4 },
                 "SE-461": { marks: 70, grade: "B-", gradePoint: 2.8 }
@@ -777,6 +849,7 @@ export const semester3: RawSemesterData = {
             name: "TANZEEL MAZHAR",
             results: {
                 "SE-451": { marks: 81, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 83, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 74, grade: "B", gradePoint: 3.0 },
                 "SE-457": { marks: 92, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 84, grade: "A-", gradePoint: 3.8 }
@@ -787,6 +860,7 @@ export const semester3: RawSemesterData = {
             name: "UMAMAH IBREEQ ZAFAR",
             results: {
                 "SE-451": { marks: 86, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 79, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 74, grade: "B", gradePoint: 3.0 },
                 "SE-457": { marks: 91, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -797,6 +871,7 @@ export const semester3: RawSemesterData = {
             name: "URWA MUNAWAR",
             results: {
                 "SE-451": { marks: 85, grade: "A", gradePoint: 4.0 },
+                "SE-453": { marks: 79, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 64, grade: "C+", gradePoint: 2.4 },
                 "SE-457": { marks: 97, grade: "A+", gradePoint: 4.0 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -807,6 +882,7 @@ export const semester3: RawSemesterData = {
             name: "WANIYA",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 75, grade: "B+", gradePoint: 3.4 },
                 "SE-455": { marks: 81, grade: "A-", gradePoint: 3.8 },
                 "SE-457": { marks: 85, grade: "A", gradePoint: 4.0 },
                 "SE-461": { marks: 88, grade: "A", gradePoint: 4.0 }
@@ -817,6 +893,7 @@ export const semester3: RawSemesterData = {
             name: "YUSMA MAJID",
             results: {
                 "SE-451": { marks: 80, grade: "A-", gradePoint: 3.8 },
+                "SE-453": { marks: 81, grade: "A-", gradePoint: 3.8 },
                 "SE-455": { marks: 68, grade: "B-", gradePoint: 2.8 },
                 "SE-457": { marks: 72, grade: "B", gradePoint: 3.0 },
                 "SE-461": { marks: 81, grade: "A-", gradePoint: 3.8 }
